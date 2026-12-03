@@ -4,6 +4,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Chatujme.cz
 Codolio
 Cracked Forum
@@ -15,6 +16,7 @@ HackerNews
 Hashnode
 Hubski
 Instapaper
+Itch.io
 Linktree
 LushStories
 ObservableHQ
@@ -44,6 +46,5 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
 xHamster
