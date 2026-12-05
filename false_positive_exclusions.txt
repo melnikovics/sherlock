@@ -1,4 +1,3 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
@@ -19,7 +18,6 @@ LushStories
 ObservableHQ
 Odysee
 PCGamer
-Pychess
 Rarible
 Realmeye
 Reddit
@@ -28,12 +26,10 @@ RocketTube
 Scribd
 Shelf
 SlideShare
-Splice
 Spotify
 Trakt
 TryHackMe
 Velomania
-Venmo
 Vero
 Wikipedia
 YandexMusic
