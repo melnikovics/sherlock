@@ -17,10 +17,11 @@ Hubski
 Instapaper
 Linktree
 LushStories
-Minecraft
+Memrise
 ObservableHQ
 Odysee
 PCGamer
+Pychess
 Rarible
 Realmeye
 Reddit
@@ -44,6 +45,6 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
-threads
 xHamster
