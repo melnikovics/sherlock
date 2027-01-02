@@ -1,12 +1,12 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
+Blogger
 Championat
 Chatujme.cz
-Codecademy
 Codolio
 Cracked Forum
 DMOJ
@@ -21,8 +21,10 @@ Kongregate
 Linktree
 LushStories
 Memrise
+Minecraft
 ObservableHQ
 Odysee
+OurDJTalk
 PCGamer
 Rarible
 Realmeye
@@ -47,5 +49,4 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
